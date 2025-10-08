@@ -1,0 +1,11 @@
+# Environment
+.env
+.env.*
+env/*.env
+
+# Data outputs
+data/
+
+# Python caches
+__pycache__/
+*.pyc

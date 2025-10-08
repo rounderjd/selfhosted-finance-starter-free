@@ -1,0 +1,9 @@
+{
+  "date": "Transaction Date",
+  "description": "Description",
+  "amount": "Amount",
+  "currency": "Currency",
+  "account": "Account Number",
+  "type": "Type",
+  "debit_indicator": "Debit/Credit"
+}
